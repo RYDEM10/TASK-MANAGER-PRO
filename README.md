@@ -1,16 +1,63 @@
-# React + Vite
+# React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight React app powered by Vite for fast development and modern build tooling.
 
-Currently, two official plugins are available:
+## What’s Included
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 with `react` and `react-dom`
+- Vite 8 for fast dev server startup and optimized builds
+- ESLint setup for basic code quality checks
+- A minimal file structure to help you start building quickly
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Install dependencies
 
-## Expanding the ESLint configuration
+```bash
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Run development server
+
+```bash
+npm run dev
+```
+
+Open the URL shown in your terminal to view the app.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Preview the production build locally
+
+```bash
+npm run preview
+```
+
+### Run lint checks
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+- `index.html` — entry HTML file loaded by Vite
+- `src/main.jsx` — app bootstrap and root render
+- `src/App.jsx` — main React component
+- `src/index.css` — global styles
+- `src/App.css` — component-specific styles
+- `public/` — static assets served by Vite
+
+## Tips
+
+- Edit `src/App.jsx` to start customizing the UI.
+- Use `npm run dev` for fast hot-module reloading during development.
+- Add new pages or components under `src/` as your project grows.
+
+## Notes
+
+This project is configured as a modern React + Vite starter app. It is intentionally small so you can adapt it to your needs quickly.
